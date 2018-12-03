@@ -1,6 +1,6 @@
-## For update firmware with Arduino IDE:
+# For update firmware with Arduino IDE:
 
-* To update from a previous version, click on Electronic Cats SAM  Core for Arduino in Boards Manager, then click Update.
+To update from a previous version, click on Electronic Cats SAM  Core for Arduino in Boards Manager, then click Update.
 
 1. The Electronic Cats Core requires Arduino IDE 1.6.7 or above (including 1.8.x).
 2. In the Arduino IDE, click File->Preferences.
