@@ -1,6 +1,4 @@
-# Circuit python
-
-## Build CircuitPython for CatWAN USB Stick
+# Build CircuitPython for CatWAN USB Stick
 
 ### Fetch the Code to Build
 
@@ -83,7 +81,7 @@ git pull
 git submodule update --init --recursive
 ```
 
-## Lora example
+# Lora example
 
 Necessary libraries:
 
