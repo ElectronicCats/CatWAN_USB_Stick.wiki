@@ -1,4 +1,11 @@
-# Build CircuitPython for CatWAN USB Stick
+# Install Circuit python
+
+## Easy versión download firmware
+Download a version according to your needs from the official repository
+
+[Download lasted version](https://github.com/adafruit/circuitpython/releases)
+
+## Build CircuitPython for CatWAN USB Stick
 
 ### Fetch the Code to Build
 
@@ -81,7 +88,7 @@ git pull
 git submodule update --init --recursive
 ```
 
-# Lora example
+# Lora example communication
 
 Necessary libraries:
 
@@ -89,7 +96,7 @@ Necessary libraries:
 - [Adafruit CircuitPython BusDevice](https://github.com/adafruit/Adafruit_CircuitPython_BusDevice)
 
 ```
-# Simple demo of sending and recieving data with the RFM95 LoRa radio.
+# Simple demo of sending and receiving data with the RFM95 LoRa radio.
 # Author: Tony DiCola
 import board
 import busio
