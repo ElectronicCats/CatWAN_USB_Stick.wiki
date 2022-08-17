@@ -41,6 +41,11 @@ Monitor commands:
 	get_config
  ..help
 
+## Usage
+
+set_rx -> LoRa Sniffer goes into rx mode and changes rx_status to 1 if the frequency value is between 902 MHz and 923 MHz, it can accept the frequency value as an argument.
+
+
 ## Example
 
 input->
