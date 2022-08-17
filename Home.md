@@ -45,6 +45,27 @@ Monitor commands:
 
 set_rx -> LoRa Sniffer goes into rx mode and changes rx_status to 1 if the frequency value is between 902 MHz and 923 MHz, it can accept the frequency value as an argument.
 
+set_freq -> Sets the frequency between 902 MHz and 923 MHz.
+
+set_sf -> Sets the spread factor value between 6 and 12.
+
+set_cr -> Sets the coding rate value between 5 and 8.
+
+set_bw -> Sets the bandwidth value using 0 - 8.
+          0 - Bandwidth set to 7.8 kHz
+          1 - Bandwidth set to 10.4 kHz
+          2 - Bandwidth set to 15.6 kHz
+          3 - Bandwidth set to 20.8 kHz
+          4 - Bandwidth set to 31.25 kHz
+          5 - Bandwidth set to 41.7 kHz
+          6 - Bandwidth set to 62.5 kHz
+          7 - Bandwidth set to 125 kHz
+          8 - Bandwidth set to 250 kHz
+
+
+
+
+
 
 ## Example
 
