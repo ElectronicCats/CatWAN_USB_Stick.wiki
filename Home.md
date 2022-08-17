@@ -63,6 +63,14 @@ set_bw -> Sets the bandwidth value using 0 - 8.
           7 - Bandwidth set to 125 kHz
           8 - Bandwidth set to 250 kHz
 
+set_tx - > Use xxx. The value xxx represents a 3-digit number.
+
+set_tx_hex -> Use 0xyy. The value yy represents any pair of hexadecimal digits.
+
+set_tx_ascii -> Use for send ASCII message.
+
+set_chann -> Sets the LoRaWAN channel value between 0 and 63.
+
 
 ## Example
 
