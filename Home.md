@@ -52,6 +52,7 @@ set_sf -> Sets the spread factor value between 6 and 12.
 set_cr -> Sets the coding rate value between 5 and 8.
 
 set_bw -> Sets the bandwidth value using 0 - 8.
+
           0 - Bandwidth set to 7.8 kHz
           1 - Bandwidth set to 10.4 kHz
           2 - Bandwidth set to 15.6 kHz
