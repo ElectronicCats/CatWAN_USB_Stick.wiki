@@ -19,7 +19,9 @@ The CATWAN-USBStick has a LoRa RFM95 radio chip.
 If we type help in the serial terminal we can see the commands that the LoRa Sniffer tool has:
 
 Fw version: 0.2v
-	Configuration commands:
+
+Configuration commands:
+
 	set_rx
 	set_tx
 	set_tx_hex
@@ -29,7 +31,9 @@ Fw version: 0.2v
 	set_sf
 	set_bw
 	set_cr
- Monitor commands:
+
+Monitor commands:
+
  	get_freq
  	get_sf
 	get_bw
@@ -40,11 +44,13 @@ Fw version: 0.2v
 ## Example
 
 input->
+
 	set_freq 903.9
 	set_sf 8
 	set_cr 5
 	set_rx 
 output-> 
+
 	Frequency set to 903.90 MHz
 	Spreading factor set to 8
 	CodingRate set to 4/5
@@ -53,6 +59,7 @@ output->
 Received packet '
 19 bytes ' 401F80C0ED000305018BB696B5827DFEA36D33
 ASCII: '@⸮&⸮⸮⸮⸮⸮}⸮⸮m3' with RSSI -81
+
 Received packet '
 19 bytes ' 401F80C0ED00070501D8FF1D53C1976AAEEF71
 ASCII: '@⸮&⸮⸮S⸮⸮j⸮⸮⸮q' with RSSI -122
