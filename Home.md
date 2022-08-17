@@ -63,10 +63,6 @@ set_bw -> Sets the bandwidth value using 0 - 8.
           8 - Bandwidth set to 250 kHz
 
 
-
-
-
-
 ## Example
 
 input->
