@@ -43,6 +43,8 @@ Monitor commands:
 
 ## Usage
 
+### Configuration commands:
+
 set_rx -> LoRa Sniffer goes into rx mode and changes rx_status to 1 if the frequency value is between 902 MHz and 923 MHz, it can accept the frequency value as an argument.
 
 set_freq -> Sets the frequency between 902 MHz and 923 MHz.
@@ -71,6 +73,17 @@ set_tx_ascii -> Use for send ASCII message.
 
 set_chann -> Sets the LoRaWAN channel value between 0 and 63.
 
+### Monitor commands.
+
+get_freq -> get frequency value.
+
+get_sf -> get spreading factor value
+
+get_cr -> Get coding rate value. 
+
+get_bw -> Get bandwidth value.
+
+get_config -> Get radio configurations
 
 ## Example
 
