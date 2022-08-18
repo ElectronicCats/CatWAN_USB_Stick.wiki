@@ -2,7 +2,7 @@
 
 Welcome to the CatWAN USB Stick Wiki!
 
-Revision v0.1
+Revision v0.1*
 
 # Electronic Cats ® 2022
 
@@ -73,17 +73,17 @@ set_tx_ascii -> Use for send ASCII message.
 
 set_chann -> Sets the LoRaWAN channel value between 0 and 63.
 
-### Monitor commands.
+### Monitor commands:
 
 get_freq -> get frequency value.
 
-get_sf -> get spreading factor value
+get_sf -> get spreading factor value.
 
 get_cr -> Get coding rate value. 
 
 get_bw -> Get bandwidth value.
 
-get_config -> Get radio configurations
+get_config -> Get radio configurations.
 
 ## Example
 
