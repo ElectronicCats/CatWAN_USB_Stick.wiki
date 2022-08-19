@@ -99,38 +99,38 @@ output->
 	Spreading factor set to 8
 	CodingRate set to 4/5
 	LoRa radio receiving at 903.90 MHz
-...
+	...
 
-Received packet '
-19 bytes ' 401F80C0ED000305018BB696B5827DFEA36D33
-ASCII: '@⸮&⸮⸮⸮⸮⸮}⸮⸮m3' with RSSI -81
+	Received packet '
+	19 bytes ' 401F80C0ED000305018BB696B5827DFEA36D33
+	ASCII: '@⸮&⸮⸮⸮⸮⸮}⸮⸮m3' with RSSI -81
 
-Received packet '
-19 bytes ' 401F80C0ED00070501D8FF1D53C1976AAEEF71
-ASCII: '@⸮&⸮⸮S⸮⸮j⸮⸮⸮q' with RSSI -122
-
-input -> 
-
-set_tx_hex AB CD EF 12 34 56 78 90
-
-output -> 
-
-171 205 239 18 52 86 120 144 
-8 Byte(s) sent
+	Received packet '
+	19 bytes ' 401F80C0ED00070501D8FF1D53C1976AAEEF71
+	ASCII: '@⸮&⸮⸮S⸮⸮j⸮⸮⸮q' with RSSI -122
 
 input -> 
 
-set_tx 123
+	set_tx_hex AB CD EF 12 34 56 78 90
 
 output -> 
 
-123 
-1 Byte(s) sent
+	171 205 239 18 52 86 120 144 
+	8 Byte(s) sent
 
 input -> 
 
-set_tx_ascii hello_world
+	set_tx 123
 
 output -> 
 
-hello_world ASCII message sent
+	123 
+	1 Byte(s) sent
+
+input -> 
+
+	set_tx_ascii hello_world
+
+output -> 
+
+	hello_world ASCII message sent
