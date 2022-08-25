@@ -1,6 +1,6 @@
 # Install Circuit python
 
-## Easy versión download firmware
+## Easy version download firmware
 Download a version according to your needs from the official repository
 
 [Download lasted version](https://github.com/adafruit/circuitpython/releases)
