@@ -2,7 +2,7 @@
 
 ## CLI
 
-If we type help in the serial terminal we can see the commands that the LoRa Sniffer tool has:
+Typing help in the serial terminal we can see the commands that the LoRa Sniffer tool has:
 
 Fw version: 0.2v
 
