@@ -9,13 +9,13 @@
     * [Key Features](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki)
   * [How does it work?](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki)
 
+* [**Schematics and Datasheets**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki)
+
 * [**First Steps**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki)
 
 * [**Examples**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki)
 
 * [**LoRa and LoRaWAN**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki)
-
-* [**Schematics and Datasheets**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki)
 
 * [**FAQs**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/FAQs)
 
