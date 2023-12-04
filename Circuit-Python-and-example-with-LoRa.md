@@ -1,5 +1,8 @@
 # Install Circuit python
 
+## What is CircuitPython?
+**CircuitPython** is a Python implementation designed for programming microcontrollers and development boards. Developed by Adafruit Industries, it simplifies hardware programming by providing a Python interface directly on the microcontroller. This approach makes microcontroller programming accessible for beginners and eliminates the need to work with low-level languages. CircuitPython includes preinstalled libraries and modules to facilitate interaction with sensors and actuators. Its simplicity and user-friendly nature make it an excellent choice for those looking to start with hardware programming.
+
 ## Easy version download firmware
 Download a version according to your needs from the official repository
 
