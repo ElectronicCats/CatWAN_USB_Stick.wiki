@@ -9,7 +9,7 @@ Are you eager to dive into the intricacies of LoRa technology, troubleshoot your
 * Based on the RFM95
 * RX LED as reception indicator, programmable by the user
 * Easy reprogramming compatible with Arduino and Circuit Python
-* Can be used with the 915MHz and 868MHz frequency bands. (Depends on the version selected)
+* Can be used with the 915MHz and 868MHz frequency bands. **(Depends on the version selected)**
 * Compatible with the [App LoRa Sniffer](https://github.com/ElectronicCats/LoRa_Sniffer)
 * Open Source
 
