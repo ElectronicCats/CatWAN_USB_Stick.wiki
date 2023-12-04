@@ -11,6 +11,8 @@
 
 * [**Schematics and Datasheets**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets)
   * [**Schematics**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets#schematics)
+    * [**SAMD21 Version**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets#samd21-version)
+    * [**RP2040 Version**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets#rp2040-version)
   * [**Datasheets**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets#datasheets)
 
 
