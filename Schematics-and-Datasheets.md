@@ -6,11 +6,17 @@ This device features a SAMD21 ARM Cortex microcontroller at 48Mhz with native US
 ## SAMD21 Version
 
 <p align="center">
-    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/f25e1314-8031-4bf8-a729-8e9f34a6458f" width="80%">
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/f25e1314-8031-4bf8-a729-8e9f34a6458f" width="100%">
     <br><strong>SAMD21 version Schematic</strong>
 </p>
 
 ### SAMD21 Microcontroller:
+The powerful SAMD21 microcontroller is responsible for carrying out all the processing and obtaining the information obtained from the RFM95W chip.
+
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/86b92461-4b89-4c8e-a1bd-7321de4dd469" width="40%">
+    <br><strong>SAMD21 Microcontroller</strong>
+</p>
 
 
 ### Radio Frequency chip (RFM95W):
@@ -25,8 +31,8 @@ The heart of the CatWAN USB Stick is the RFM95W chip, a radio frequency (RF) mod
 
 
 <p align="center">
-    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/8c6eccd6-f563-499a-aa15-68450877c6f1" width="70%">
-    <br><strong>Level Shifter</strong>
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/81dfda85-9023-482c-b234-c96759102258" width="30%">
+    <br><strong>LEDs indicators</strong>
 </p>
 
 ## Power Supply Stage:
@@ -43,7 +49,12 @@ The shield includes a dedicated power supply stage, optimizing the energy requir
 ## RP2040 Version
 
 ### RP2040 Microcontroller:
+The RP2040 is also a powerful microcontroller that is responsible for carrying out all the processing and obtaining the information obtained from the RFM95W chip.
 
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/9e018fe1-2cfb-4838-99ec-9a1b777a677d" width="40%">
+    <br><strong>SAMD21 Microcontroller</strong>
+</p>
 
 ### Radio Frequency chip (RFM95W):
 The heart of the CatWAN USB Stick is the RFM95W chip, a radio frequency (RF) module specifically designed for long-range communication applications, commonly found in systems based on LoRa technology.
