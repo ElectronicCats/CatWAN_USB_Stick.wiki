@@ -21,9 +21,10 @@ Elevate your LoRa technology development with the CatWAN USB Stick – your esse
 
 Select the appropriate one for your application, the most important thing is to select the frequency band based on that accepted in your region.
 
-## **Find yours in our official store!**
-<a href="https://electroniccats.com/store/catwan-usb-stick/">
-  <p align="center">
-  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="130" />
-  </p>
-</a>
+<p align="center">
+    <a href="https://electroniccats.com/store/catwan-usb-stick/">
+        <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" alt="CatWANShield" height="130">
+        <br>
+        <strong>Get yours here!</strong>
+    </a>
+</p>
