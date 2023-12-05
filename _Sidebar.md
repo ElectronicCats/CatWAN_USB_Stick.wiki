@@ -7,7 +7,6 @@
 * [**CatWAN USB Stick**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/CatWAN-USB-Stick)
   * [What is CatWAN USB Stick?](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/CatWAN-USB-Stick#what-is-catwan-usb-stick)
     * [Key Features](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/CatWAN-USB-Stick#key-features)
-  * [How does it work?](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/CatWAN-USB-Stick#how-does-it-work)
 
 * [**Schematics and Datasheets**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets)
   * [**Schematics**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets#schematics)
