@@ -40,11 +40,9 @@ The heart of the CatWAN USB Stick is the RFM95W chip, a radio frequency (RF) mod
 The shield includes a dedicated power supply stage, optimizing the energy requirements for efficient operation. This stage is designed to provide stable power, contributing to the overall reliability of the LoRa communication.
 
 <p align="center">
-    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/2fab9490-a152-4324-873e-aec2879dab7c" width="70%">
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/917dd005-4487-4f1f-9c3c-6c7de27d48ba" width="70%">
     <br><strong>Power Supply Stage</strong>
 </p>
-
-
 
 ## RP2040 Version
 
@@ -52,24 +50,26 @@ The shield includes a dedicated power supply stage, optimizing the energy requir
 The RP2040 is also a powerful microcontroller that is responsible for carrying out all the processing and obtaining the information obtained from the RFM95W chip.
 
 <p align="center">
-    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/9e018fe1-2cfb-4838-99ec-9a1b777a677d" width="40%">
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/353ea464-bfa8-4344-844e-77d4e30da63a" width="40%">
     <br><strong>SAMD21 Microcontroller</strong>
 </p>
+
 
 ### Radio Frequency chip (RFM95W):
 The heart of the CatWAN USB Stick is the RFM95W chip, a radio frequency (RF) module specifically designed for long-range communication applications, commonly found in systems based on LoRa technology.
 
 <p align="center">
-    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/24af425f-1acd-4ccb-becc-37a798a1a18c" width="80%">
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/97a667e5-fe4f-4b3e-ad94-da9bb4857d0c" width="80%">
     <br><strong>RFM95W Radio Frequency chip</strong>
 </p>
 
+
+
 ## LEDs indicators:
 
-
 <p align="center">
-    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/8c6eccd6-f563-499a-aa15-68450877c6f1" width="70%">
-    <br><strong>Level Shifter</strong>
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/117fc9ad-e8b8-474d-937e-a45b6ba37dbc" width="70%">
+    <br><strong>LEDs indicators</strong>
 </p>
 
 
@@ -78,11 +78,16 @@ The heart of the CatWAN USB Stick is the RFM95W chip, a radio frequency (RF) mod
 The shield includes a dedicated power supply stage, optimizing the energy requirements for efficient operation. This stage is designed to provide stable power, contributing to the overall reliability of the LoRa communication.
 
 <p align="center">
-    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/2fab9490-a152-4324-873e-aec2879dab7c" width="70%">
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/2bd3fef8-e411-4161-a87b-2786711bb081" width="50%">
     <br><strong>Power Supply Stage</strong>
 </p>
 
+## Flash memory
 
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/1ab840a0-8ef5-4f3f-85f8-9dd22794f4f6" width="50%">
+    <br><strong>Flash memory</strong>
+</p>
 
 # Datasheets
 
