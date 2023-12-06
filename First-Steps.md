@@ -1,5 +1,3 @@
-# First Steps
-
 Before starting to use our CatWAN USB Stick, you only need to install the core for your board and some libraries.
 
 # Downloading and installing Arduino IDE
