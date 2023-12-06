@@ -1,7 +1,7 @@
 # Welcome to the CatWAN USB Stick Wiki!
 
 <p align="center">
-    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/51508bc4-9d92-4624-85f6-da037400540e" width="40%">
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/51508bc4-9d92-4624-85f6-da037400540e" width="60%">
     <br><strong>CatWAN USB Stick</strong>
 </p>
 
