@@ -122,6 +122,15 @@ After finding the library, it is necessary to press the button â€œ_**Install**_â
 
 # Installing Arduino-SerialCommand
 Download the latest version of the library from the repository: [Arduino-SerialCommand](https://github.com/kroimon/Arduino-SerialCommand)
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/3662c312-1ec4-40db-9f1e-3d17e15219bd" width="85%">
+</p>
 
+Once you download the library go to Arduino IDE-> Sketch-> Include Library-> Add .ZIP Library...
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/f681c2df-15a5-484b-b5ff-0daced0c5ae1" width="50%">
+</p>
+
+Select the downloaded file and finish the process, once this process is finished the library will be installed.
 
 
