@@ -1,5 +1,5 @@
 # Schematics
-The CatWAN USB Stick comes equipped with a special firmware image, transforming it into a versatile LoRa sniffer. It enables you to effortlessly capture data exchanges in LoRa networks, supporting packet modes like LoRa® package mode or LoRaWAN™ Class A, B, and C. While the firmware is currently open source, allowing you to find it in our repository alongside the schematic, the device is also easily reprogrammable through Arduino IDE and its USB port or via a J-Link, ATMEL-ICE, or a DIY SWD programmer.
+The CatWAN USB Stick comes equipped with a special firmware image, transforming it into a versatile LoRa sniffer. It enables you to effortlessly capture data exchanges in LoRa networks, supporting packet modes like LoRa® packet mode or LoRaWAN™ Class A, B, and C. While the firmware is currently open source, allowing you to find it in our repository alongside the schematic, the device is also easily reprogrammable through Arduino IDE and its USB port or via a J-Link, ATMEL-ICE, or a DIY SWD programmer.
 
 This device features a SAMD21 ARM Cortex microcontroller at 48Mhz with native USB 2.1, boasting 256Kb for programming and compatibility with Arduino and Circuit Python.
 
@@ -27,7 +27,7 @@ The heart of the CatWAN USB Stick is the RFM95W chip, a radio frequency (RF) mod
     <br><strong>RFM95W Radio Frequency chip</strong>
 </p>
 
-## LEDs indicators:
+## LED indicators:
 
 
 <p align="center">
