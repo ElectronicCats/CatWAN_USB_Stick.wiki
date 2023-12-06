@@ -36,6 +36,7 @@ To use the Electronic Cats boards it is necessary to add the Electronic Cats boa
 </a>
 
 2. Install the latest version of the **Electronic Cats SAMD Boards** package.
+
 <a>
  <p align="center">
   <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/4f756f2a-4906-4de5-9b81-fe099b38ac95" width="80%"/>
@@ -43,11 +44,13 @@ To use the Electronic Cats boards it is necessary to add the Electronic Cats boa
 </a>
 
 3. Close Boards Manager, then go to Tools>Board>Electronic Cats SAMD (L)(C) Core for Arduino>Electronic Cats CatWAN USB Stick.
+
 <a>
  <p align="center">
   <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/4189886d-05b1-4c07-aeb5-339026f5b033" width="80%"/>
  </p>
 </a>
+
 4. Plug in the board. The blink sketch should be running.
 
 5. Select the correct port by clicking on Tools>Port.
