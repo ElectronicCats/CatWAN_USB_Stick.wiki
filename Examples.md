@@ -21,40 +21,30 @@ Remember that to use this module you need to have the "_LoRa library by Sandeep 
 
 The LoRa technology, on its own, is ideal for applications that require long-range communication and low energy consumption. Its main uses include sending and receiving information over considerable distances, as well as remote control.
 
+In the LoRa examples, we will show seamless communication between two boards using LoRa technology. To achieve this we will need two CatWAN USB Sticks that have LoRa technology.
 
-In the LoRa examples, we will show seamless communication between two boards using LoRa technology. To achieve this we will need two boards that have LoRa technology.
+In this case, we will use a CatWAN USB Stick RP2040 version and a CatWAN USB Stick SAMD version.
 
-In this case, we will use the Arduino UNO R3 together with the CatWAN Arduino LoRa Shield and another of our boards, the BastWAN, which is compatible with LoRa technology. The BastWAN is available in our store. This combination of hardware illustrates the versatility and compatibility of different products.
 
 ## Example Device-to-device communication
 
-For this first example, we will use the basic examples from the repository, you can find this in the [LoRa Examples folder](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY).
+For this first example, we will use the basic examples from the repository, for the examples from the CatWAN USB Stick SAMD version you can find them in the [LoRa examples folder](https://github.com/ElectronicCats/CatWAN_USB_Stick/tree/master/Fw/LoRa_PHY).
 
-If you are using two Arduino UNO boards and two CatWAN Arduino LoRa Shields, you will only have to upload the codes from the LoRa Examples folder.
+In the case of using a CatWAN USB Stick RP2040 version, you must download the examples directly from the [Latest Release](https://github.com/ElectronicCats/CatWAN_USB_Stick/releases/tag/v3.0)
 
-<p align="center">
-    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/64db546f-d8b2-4ba0-8793-94cda0bf51e7" width="80%">
-    <br><strong>Using two CatWAN Arduino LoRa Shield + Arduino UNO R4 WiFi</strong>
-</p>
+So, we will upload the "[LoRaReceiver example code](https://github.com/ElectronicCats/CatWAN_USB_Stick/tree/master/Fw/LoRa_PHY/LoRaReceiver)" to our CatWAN USB Stick SAMD version.
 
-In case you use an **Arduino UNO + CatWAN Arduino LoRa Shield** and another different board with LoRa. The code to upload to your Arduino UNO must be one of those found in the LoRa Examples folder according to its role (Sender or Receiver) and the code to upload to your other board will depend on the module and library used.
-
-
-In this case, **we will use a BastWAN as a sender device and a CatWAN Arduino LoRa Shield + Arduino R4 WiFi as a receiver device**.
+Then, we will upload the "[lorasender.uf2](https://github.com/ElectronicCats/CatWAN_USB_Stick/releases/download/v3.0/lorasender.uf2)" to our CatWAN USB Stick RP2040 version.
 
 <p align="center">
-    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/da1027d3-8274-4042-b6bb-475779cfa40d" width="80%">
-    <br><strong>Using a CatWAN Arduino LoRa Shield + Arduino UNO R4 WiFi and a BastWAN</strong>
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/134830a3-0e72-4e5e-b4f7-f53e9217c487" width="60%">
+    <br><strong>CatWAN USB Stick RP2040 Release</strong>
 </p>
-
-So, we will upload the "[LoRaReceiver example code](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY/LoRaReceiver)" to our Arduino R4 WiFi.
-
-As mentioned above, when using a different board, it is necessary to use the example for the board to use, in our case, we will upload the [BastWAN Sender example code](https://github.com/ElectronicCats/BastWAN/tree/master/Examples/LoRa-PHY/LoRaSenderRAK4260) to our BastWAN.
 
 After this, our boards should start communicating and now we will be able to see the values we receive through the serial port:
 
 <p align="center">
-    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/c91f3ef9-fdc6-4fee-9541-f8e56b6f4b3c" width="60%">
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/cb170d00-bbd4-4b95-80ab-a11cf3124ee7" width="60%">
     <br><strong>Serial Output</strong>
 </p>
 
