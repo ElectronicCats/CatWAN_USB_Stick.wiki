@@ -15,8 +15,6 @@ After installing the Arduino IDE you should see the next window.
 After installing the Arduino IDE, it will be required to install the libraries needed to start with the CatWAN Arduino LoRa Shield.
 
 
-
-
 # Installing CatWAN Stick Cores
 
 To update a previous version, click on Electronic Cats SAMD Core for Arduino in Boards Manager, then click Update.
@@ -30,19 +28,58 @@ To use the Electronic Cats boards it is necessary to add the Electronic Cats boa
 4. Save preferences, then go to Arduino IDE>Tools>Board>Boards Manager.
  
 ## For SAMD21 version
-1. Install the **Arduino SAMD Boards (32-bits ARM Cortex-M0+)** package. Use version 1.6.2 or higher.
-2. Install the latest version of **Electronic Cats SAMD Boards Core** package.
+1. Install the **Arduino SAMD Boards (32-bits ARM Cortex-M0+)** package. Use version the latest version.
+<a>
+ <p align="center">
+  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/dc4a5985-e33a-47c2-b807-4523f4c56f2e" width="80%"/>
+ </p>
+</a>
+
+2. Install the latest version of the **Electronic Cats SAMD Boards** package.
+<a>
+ <p align="center">
+  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/4f756f2a-4906-4de5-9b81-fe099b38ac95" width="80%"/>
+ </p>
+</a>
+
 3. Close Boards Manager, then go to Tools>Board>Electronic Cats SAMD (L)(C) Core for Arduino>Electronic Cats CatWAN USB Stick.
+<a>
+ <p align="center">
+  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/4189886d-05b1-4c07-aeb5-339026f5b033" width="80%"/>
+ </p>
+</a>
 4. Plug in the board. The blink sketch should be running.
+
 5. Select the correct port by clicking on Tools>Port.
+
 6. You can now upload your own sketch.
 
 ## For RP2040 version
-1. Install the **Arduino SAMD Boards (32-bits ARM Cortex-M0+)** package. Use version 1.6.2 or higher.
-2. Install the latest version of **Electronic Cats SAMD Boards Core** package.
-3. Close Boards Manager, then go to Tools>Board>Electronic Cats SAMD (L)(C) Core for Arduino>Electronic Cats CatWAN USB Stick.
+1. Install the **Arduino Mbed OS RP2040 Boards** package. Use the latest version.
+<a>
+ <p align="center">
+  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/c9dc1de5-661b-444c-9994-64b5fa336a3e" width="80%"/>
+ </p>
+</a>
+
+2. Install the latest version of the **Electronic Cats Mbed OS RP2040 Boards** package.
+<a>
+ <p align="center">
+  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/2046a320-f166-4785-a5db-26233b572d24" width="80%"/>
+ </p>
+</a>
+
+3. Close Boards Manager, then go to Tools>Board>Electronic Cats Mbed OS RP2040 Boards>Electronic Cats CatWAN USB Stick 2040.
+<a>
+ <p align="center">
+  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/981e4b4b-fa30-44ad-93aa-4feff4b8fa47" width="80%"/>
+ </p>
+</a>
+
 4. Plug in the board. The blink sketch should be running.
+
 5. Select the correct port by clicking on Tools>Port.
+
 6. You can now upload your own sketch.
 
 # Installing LoRa library
