@@ -15,9 +15,9 @@
   * [**Datasheets**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets#datasheets)
 
 
-* [**First Steps**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki)
+* [**First Steps**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/First-Steps)
 
-* [**Examples**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki)
+* [**Examples**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Examples)
 
 * [**LoRa and LoRaWAN**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki)
 
