@@ -14,7 +14,6 @@
     * [**RP2040 Version**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets#rp2040-version)
   * [**Datasheets**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets#datasheets)
 
-
 * [**First Steps**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/First-Steps)
   * [Installing Arduino IDE](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/First-Steps#downloading-and-installing-arduino-ide)
   * [Installing CatWAN Stick Cores](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/First-Steps#installing-catwan-stick-cores)
@@ -25,6 +24,8 @@
   * [Installing Arduino Serial Command Library](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/First-Steps#installing-arduino-serialcommand)
 
 * [**Examples**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Examples)
+
+* [**LoRa Sniffer**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/LoRaSniffer)
 
 * [**LoRa and LoRaWAN**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/LoRa-and-LoRaWAN)
   * [What is LoRa?](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/LoRa-and-LoRaWAN#what-is-lora-long-range)
