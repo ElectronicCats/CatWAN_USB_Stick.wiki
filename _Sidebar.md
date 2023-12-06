@@ -24,6 +24,7 @@
   * [Installing Arduino Serial Command Library](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/First-Steps#installing-arduino-serialcommand)
 
 * [**Examples**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Examples)
+  * [**Using LoRa**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Examples#using-lora)
 
 * [**LoRa Sniffer**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/LoRaSniffer)
 
