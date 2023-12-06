@@ -8,7 +8,7 @@ After installing the Arduino IDE you should see the next window.
 
 <a>
  <p align="center">
-  <img src="https://user-images.githubusercontent.com/107638696/216461501-4e53cdaa-5579-4f11-9d7f-d41db0e1a244.png" height="500" />
+  <img src="https://user-images.githubusercontent.com/107638696/216461501-4e53cdaa-5579-4f11-9d7f-d41db0e1a244.png" height="600" />
  </p>
 </a>
 
@@ -31,7 +31,7 @@ To use the Electronic Cats boards it is necessary to add the Electronic Cats boa
 1. Install the **Arduino SAMD Boards (32-bits ARM Cortex-M0+)** package. Use version the latest version.
 <a>
  <p align="center">
-  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/dc4a5985-e33a-47c2-b807-4523f4c56f2e" width="80%"/>
+  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/dc4a5985-e33a-47c2-b807-4523f4c56f2e" width="60%"/>
  </p>
 </a>
 
@@ -39,7 +39,7 @@ To use the Electronic Cats boards it is necessary to add the Electronic Cats boa
 
 <a>
  <p align="center">
-  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/4f756f2a-4906-4de5-9b81-fe099b38ac95" width="80%"/>
+  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/4f756f2a-4906-4de5-9b81-fe099b38ac95" width="60%"/>
  </p>
 </a>
 
@@ -47,7 +47,7 @@ To use the Electronic Cats boards it is necessary to add the Electronic Cats boa
 
 <a>
  <p align="center">
-  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/4189886d-05b1-4c07-aeb5-339026f5b033" width="80%"/>
+  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/4189886d-05b1-4c07-aeb5-339026f5b033" width="70%"/>
  </p>
 </a>
 
@@ -61,21 +61,21 @@ To use the Electronic Cats boards it is necessary to add the Electronic Cats boa
 1. Install the **Arduino Mbed OS RP2040 Boards** package. Use the latest version.
 <a>
  <p align="center">
-  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/c9dc1de5-661b-444c-9994-64b5fa336a3e" width="80%"/>
+  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/c9dc1de5-661b-444c-9994-64b5fa336a3e" width="60%"/>
  </p>
 </a>
 
 2. Install the latest version of the **Electronic Cats Mbed OS RP2040 Boards** package.
 <a>
  <p align="center">
-  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/2046a320-f166-4785-a5db-26233b572d24" width="80%"/>
+  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/2046a320-f166-4785-a5db-26233b572d24" width="60%"/>
  </p>
 </a>
 
 3. Close Boards Manager, then go to Tools>Board>Electronic Cats Mbed OS RP2040 Boards>Electronic Cats CatWAN USB Stick 2040.
 <a>
  <p align="center">
-  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/981e4b4b-fa30-44ad-93aa-4feff4b8fa47" width="80%"/>
+  <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/981e4b4b-fa30-44ad-93aa-4feff4b8fa47" width="70%"/>
  </p>
 </a>
 
@@ -115,10 +115,20 @@ The library you must look for is the one from “_by Sandeep Mistry_”, as in t
 
 After finding the library, it is necessary to press the button “_**Install**_”. 
 
-# Installing lorawan library
+# Installing LoRaWAN library
 
+Download the latest version of the library from the repository: [Arduino LoRaWAN Library](https://github.com/mcci-catena/arduino-lorawan)
 
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/bb851572-c51b-4301-af57-a146653f5a45" width="85%">
+</p>
 
+Once you download the library go to Arduino IDE-> Sketch-> Include Library-> Add .ZIP Library...
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/f681c2df-15a5-484b-b5ff-0daced0c5ae1" width="50%">
+</p>
+
+Select the downloaded file and finish the process, once this process is finished the library will be installed.
 
 # Installing Arduino-SerialCommand
 Download the latest version of the library from the repository: [Arduino-SerialCommand](https://github.com/kroimon/Arduino-SerialCommand)
