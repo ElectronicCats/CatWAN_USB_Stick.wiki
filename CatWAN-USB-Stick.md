@@ -4,7 +4,7 @@ Are you eager to dive into the intricacies of LoRa technology, troubleshoot your
 
 ### Key Features
 * Works with any PC, Raspberry Pi or BeagleBone, even a smartphone or tablet
-* Supports packet mode LoRa® (package mode) or LoRaWAN ™ Class A, B and C
+* Supports packet mode LoRa® (packet mode) or LoRaWAN ™ Class A, B and C
 * Compatible with The Things Network and other LoRaWAN networks
 * Based on the RFM95
 * RX LED as reception indicator, programmable by the user
