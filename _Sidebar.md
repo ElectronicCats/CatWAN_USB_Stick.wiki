@@ -27,6 +27,8 @@
 
 * [**LoRa Sniffer**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/LoRaSniffer)
 
+* [**Update Bootloader**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Update-bootloader)
+
 * [**LoRa and LoRaWAN**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/LoRa-and-LoRaWAN)
   * [What is LoRa?](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/LoRa-and-LoRaWAN#what-is-lora-long-range)
   * [What is LoRaWAN?](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/LoRa-and-LoRaWAN#what-is-lorawan-long-range-wide-area-network)
