@@ -2,7 +2,7 @@
 LoRa is a modulation technology, while LoRaWAN is a protocol. LoRa is responsible for transmitting the data, while LoRaWAN provides network services, such as authentication, encryption, and device management.
 
 ## What is the transmission range of LoRa and LoRaWAN?
-The transmission range of LoRa and LoRaWAN depends on a variety of factors, including the power of the transmitter, the sensitivity of the receiver, the environment
+The transmission range of LoRa and LoRaWAN depends on a variety of factors, including the power of the transmitter, the sensitivity of the receiver, and the environment.
 
 Find more information about LoRa and LoRaWAN in the: [LoRa and LoRaWAN](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN) section.
 
