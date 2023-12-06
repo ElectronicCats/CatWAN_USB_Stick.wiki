@@ -87,5 +87,3 @@ Download the latest version of the library from the repository: [Arduino-SerialC
 
 
 
-
-> Written with [StackEdit](https://stackedit.io/).
