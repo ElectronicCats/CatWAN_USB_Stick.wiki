@@ -15,7 +15,7 @@ For the following examples, we will use two CatWAN USB Sticks, one to send infor
    </table>
 </div>
 
-Remember that to use this module you need to have the "_LoRa library by Sandeep Mistry_" installed. If you have not installed it yet, check the section: [Install the Library](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps#install-the-library).
+Remember that to use your CatWAN USB Stick you need to have different libraries installed. If you have not installed it yet, check the section: [Install the Libraries](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps#install-the-library).
 
 # Using LoRa
 
