@@ -1,7 +1,7 @@
 ## What is CatWAN USB Stick?
 
 <p align="center">
-    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/639792f4-facc-4369-91e2-9b4c5dc6a7dc" width="60%">
+    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/639792f4-facc-4369-91e2-9b4c5dc6a7dc" width="50%">
     <br><strong>CatWAN USB Stick</strong>
 </p>
 
