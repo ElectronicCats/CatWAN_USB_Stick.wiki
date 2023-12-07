@@ -19,7 +19,8 @@ Elevate your LoRa technology development with the CatWAN USB Stick – your esse
 * RP2040 915MHz
 * RP2040 868MHz
 
-Select the appropriate one for your application, the most important thing is to select the frequency band based on that accepted in your region.
+Select the appropriate one for your application, the most important thing is to select the frequency band based on that accepted in your region. 
+For more information about which band you should use, visit [Understanding LoRaWAN Frequencies](https://wifivitae.com/2021/06/29/lorawan-freq/).
 
 <p align="center">
     <a href="https://electroniccats.com/store/catwan-usb-stick/">
