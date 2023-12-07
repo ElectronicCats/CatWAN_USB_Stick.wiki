@@ -25,7 +25,6 @@ Monitor commands:
 	get_bw
 	get_cr
 	get_config
- ..help
 
 ## Usage
 
