@@ -31,7 +31,7 @@ In this case, we will use a CatWAN USB Stick RP2040 version and a CatWAN USB Sti
 
 For this first example, we will use the basic examples from the repository, for the examples from the CatWAN USB Stick SAMD version you can find them in the [LoRa examples folder](https://github.com/ElectronicCats/CatWAN_USB_Stick/tree/master/Fw/LoRa_PHY).
 
-In the case of using a CatWAN USB Stick RP2040 version, you must download the examples directly from the [Latest Release](https://github.com/ElectronicCats/CatWAN_USB_Stick/releases/tag/v3.0)
+In the case of using a CatWAN USB Stick RP2040 version, you must download the examples directly from the [Latest Release](https://github.com/ElectronicCats/CatWAN_USB_Stick/releases).
 
 So, we will upload the "[LoRaReceiver example code](https://github.com/ElectronicCats/CatWAN_USB_Stick/tree/master/Fw/LoRa_PHY/LoRaReceiver)" to our CatWAN USB Stick SAMD version.
 
