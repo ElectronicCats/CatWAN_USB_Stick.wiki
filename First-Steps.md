@@ -100,7 +100,7 @@ A new window will open; write “**LoRa**”.
 
 <a>
  <p align="center">
-  <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/c49e102a-2f19-4b4e-ad6f-5f02fb155179" height="400" />
+  <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/c49e102a-2f19-4b4e-ad6f-5f02fb155179" height="360"/>
  </p>
 </a>
 
