@@ -35,7 +35,8 @@
 
 * [**FAQs**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/FAQs)
   * [What is the difference between LoRa and LoRaWAN?](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/FAQs#what-is-the-difference-between-lora-and-lorawan)
-  * [What is the transmission range of LoRa and LoRaWAN?](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/FAQs#what-is-the-transmission-range-of-lora-and-lorawan)
+  * [What is the range I can Sniff?](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/FAQs#what-is-the-range-i-can-sniff)
+  * [Solved Issues](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/FAQs#solved-issues)
   * [Contact Us](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/FAQs#my-question-is-not-here)
 
 
