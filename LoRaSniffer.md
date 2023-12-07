@@ -30,45 +30,33 @@ Monitor commands:
 
 ### Configuration commands:
 
-set_rx -> LoRa Sniffer goes into rx mode and changes rx_status to 1 if the frequency value is between 902 MHz and 923 MHz, it can accept the frequency value as an argument.
+    set_rx -> LoRa Sniffer goes into rx mode and changes rx_status to 1 if the frequency value is between 902 MHz and 923 MHz, it can accept the frequency value as an argument.
+    set_freq -> Sets the frequency between 902 MHz and 923 MHz.
+    set_sf -> Sets the spread factor value between 6 and 12.
+    set_cr -> Sets the coding rate value between 5 and 8.
+    set_bw -> Sets the bandwidth value using 0 - 8.
+              0 - Bandwidth set to 7.8 kHz
+              1 - Bandwidth set to 10.4 kHz
+              2 - Bandwidth set to 15.6 kHz
+              3 - Bandwidth set to 20.8 kHz
+              4 - Bandwidth set to 31.25 kHz
+              5 - Bandwidth set to 41.7 kHz
+              6 - Bandwidth set to 62.5 kHz
+              7 - Bandwidth set to 125 kHz
+              8 - Bandwidth set to 250 kHz
 
-set_freq -> Sets the frequency between 902 MHz and 923 MHz.
-
-set_sf -> Sets the spread factor value between 6 and 12.
-
-set_cr -> Sets the coding rate value between 5 and 8.
-
-set_bw -> Sets the bandwidth value using 0 - 8.
-
-          0 - Bandwidth set to 7.8 kHz
-          1 - Bandwidth set to 10.4 kHz
-          2 - Bandwidth set to 15.6 kHz
-          3 - Bandwidth set to 20.8 kHz
-          4 - Bandwidth set to 31.25 kHz
-          5 - Bandwidth set to 41.7 kHz
-          6 - Bandwidth set to 62.5 kHz
-          7 - Bandwidth set to 125 kHz
-          8 - Bandwidth set to 250 kHz
-
-set_tx - > Use a series of xxx values separated by spaces. The value xxx represents a 3-digit number.
-
-set_tx_hex -> Use a series of yy values separated by spaces. The value yy represents any pair of hexadecimal digits.
-
-set_tx_ascii -> Use for send ASCII message.
-
-set_chann -> Sets the LoRaWAN channel value between 0 and 63.
+    set_tx - > Use a series of xxx values separated by spaces. The value xxx represents a 3-digit number.
+    set_tx_hex -> Use a series of yy values separated by spaces. The value yy represents any pair of hexadecimal digits.
+    set_tx_ascii -> Use for sending ASCII messages.
+    set_chann -> Sets the LoRaWAN channel value between 0 and 63.
 
 ### Monitor commands:
 
-get_freq -> get frequency value.
-
-get_sf -> get spreading factor value.
-
-get_cr -> Get coding rate value. 
-
-get_bw -> Get bandwidth value.
-
-get_config -> Get radio configurations.
+    get_freq -> get frequency value.
+    get_sf -> get spreading factor value.
+    get_cr -> Get coding rate value. 
+    get_bw -> Get bandwidth value.
+    get_config -> Get radio configurations.
 
 ## Examples
 
