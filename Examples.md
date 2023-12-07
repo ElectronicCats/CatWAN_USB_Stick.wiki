@@ -38,7 +38,7 @@ So, we will upload the "[LoRaReceiver example code](https://github.com/Electroni
 Then, we will upload the "[lorasender.uf2](https://github.com/ElectronicCats/CatWAN_USB_Stick/releases/download/v3.0/lorasender.uf2)" to our CatWAN USB Stick RP2040 version.
 
 <p align="center">
-    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/134830a3-0e72-4e5e-b4f7-f53e9217c487" width="60%">
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/134830a3-0e72-4e5e-b4f7-f53e9217c487" width="100%">
     <br><strong>CatWAN USB Stick RP2040 Release</strong>
 </p>
 
