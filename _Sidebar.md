@@ -16,7 +16,7 @@
 
 * [**First Steps**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/First-Steps)
   * [Installing Arduino IDE](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/First-Steps#downloading-and-installing-arduino-ide)
-  * [Installing CatWAN Stick Cores](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/First-Steps#installing-catwan-stick-cores)
+  * [Installing CatWAN USB Stick Cores](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/First-Steps#installing-catwan-usb-stick-cores)
     * [For SAMD21 Version](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/First-Steps#for-samd21-version)
     * [For RP2040 Version](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/First-Steps#for-rp2040-version)
   * [Installing LoRa Library](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/First-Steps#installing-lora-library)
