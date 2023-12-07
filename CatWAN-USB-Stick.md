@@ -1,5 +1,10 @@
 ## What is CatWAN USB Stick?
 
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWAN_USB_Stick/assets/44976441/51508bc4-9d92-4624-85f6-da037400540e" width="60%">
+    <br><strong>CatWAN USB Stick</strong>
+</p>
+
 Are you eager to dive into the intricacies of LoRa technology, troubleshoot your LoRa hardware, or develop custom applications for your IoT network with LoRaWAN? Look no further – the CatWAN USB Stick is your perfect companion! This specially programmed device serves as an easy-to-use LoRa sniffer, allowing you to passively capture data exchanges between two LoRa devices using our "[LoRa Sniffer](https://github.com/ElectronicCats/LoRa_Sniffer)" an open-source network analysis tool developed for seamless integration.
 
 ### Key Features
