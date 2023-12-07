@@ -6,9 +6,6 @@ The transmission range of LoRa and LoRaWAN depends on a variety of factors, incl
 
 Find more information about LoRa and LoRaWAN in the: [LoRa and LoRaWAN](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN) section.
 
-## Solved Issues
-You can find some issues that have already been resolved in: [**Solved Issues**](https://github.com/ElectronicCats/CatWAN_USB_Stick/issues?q=is%3Aissue+is%3Aclosed).
-
 ## My question is not here! 
 
 You can always contact our Support Team by creating an issue in [Create an issue](https://github.com/ElectronicCats/CatWAN_USB_Stick/issues) or sending us a request on our [Contact Us](https://electroniccats.com/contact/) page.
