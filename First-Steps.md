@@ -15,7 +15,7 @@ After installing the Arduino IDE you should see the next window.
 After installing the Arduino IDE, it will be required to install the libraries needed to start with the CatWAN Arduino LoRa Shield.
 
 
-# Installing CatWAN Stick Cores
+# Installing CatWAN USB Stick Cores
 
 To update a previous version, click on Electronic Cats SAMD Core for Arduino in Boards Manager, then click Update.
 
