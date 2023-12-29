@@ -22,9 +22,11 @@ Elevate your LoRa technology development with the CatWAN USB Stick – your esse
 Select the appropriate one for your application, the most important thing is to select the frequency band based on that accepted in your region. 
 For more information about which band frequency you should use, visit [Understanding LoRaWAN Frequencies](https://wifivitae.com/2021/06/29/lorawan-freq/).
 
+## **Find yours in our official store!**
+
 <p align="center">
     <a href="https://electroniccats.com/store/catwan-usb-stick/">
-        <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" alt="CatWANShield" height="130">
+        <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/0c617467-052b-4ab1-a3b9-ba36e1f55a91" alt="CatWAN USB Stick" height="130">
         <br>
         <strong>Get yours here!</strong>
     </a>
