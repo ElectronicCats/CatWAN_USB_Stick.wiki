@@ -40,8 +40,15 @@
   * [Installing Arduino Serial Command Library](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/4.-First-Steps-with-CatWAN-USB-Stick#installing-arduino-serialcommand)
   * [Installing Circuit python](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/4.-First-Steps-with-CatWAN-USB-Stick#installing-circuit-python)
 
-* [**Examples**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Examples)
-  * [**Using LoRa**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Examples#using-lora)
+* [**Examples**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/5.-Examples)
+  * [**Using LoRa on Arduino IDE**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/5.-Examples#using-lora-on-arduino-ide)
+    * [Example Device-to-device communication](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/5.-Examples#example-device-to-device-communication)
+  * [Using LoRa Sniffer Tool](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/5.-Examples#using-lora-sniffer-tool)
+    * [CLI](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/5.-Examples#cli)
+    * [Usage](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/5.-Examples#usage)
+    * [Examples](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/5.-Examples#examples)
+  * [Using CircuitPython](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/5.-Examples#using-circuitpython)
+    * [LoRa example communication](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/5.-Examples#lora-example-communication)
 
 * [**LoRa Sniffer**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/LoRaSniffer)
 
