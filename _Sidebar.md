@@ -38,7 +38,7 @@
   * [Installing LoRa Library](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/4.-First-Steps-with-CatWAN-USB-Stick#installing-lora-library)
   * [Installing LoRaWAN Library](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/4.-First-Steps-with-CatWAN-USB-Stick#installing-lorawan-library)
   * [Installing Arduino Serial Command Library](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/4.-First-Steps-with-CatWAN-USB-Stick#installing-arduino-serialcommand)
-  * [Install Circuit python](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/4.-First-Steps-with-CatWAN-USB-Stick#install-circuit-python)
+  * [Installing Circuit python](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/4.-First-Steps-with-CatWAN-USB-Stick#installing-circuit-python)
 
 * [**Examples**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Examples)
   * [**Using LoRa**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Examples#using-lora)
