@@ -15,12 +15,16 @@
     * [Specifications](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/2.-CatWAN-USB-Stick#specifications)
     * [Schematics](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/2.-CatWAN-USB-Stick#schematics)
 
+* [**3. Understanding CatWAN USB Stick**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick)
+  * [SAMD21 Version](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick#samd21-version)
+    * [SAMD21 Microcontroller](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick#samd21-microcontroller)
+    * [Radio Frequency chip (RFM95W)](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick#radio-frequency-chip-rfm95w)
+    * [LED indicators](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick#led-indicators)
+    * [Power Supply Stage](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick#power-supply-stage)
+  * [RP2040 Version](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets#rp2040-version)
+    * [SAMD21 Microcontroller](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick#samd21-microcontroller)
 
-* [**Schematics and Datasheets**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets)
-  * [**Schematics**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets#schematics)
-    * [**SAMD21 Version**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets#samd21-version)
-    * [**RP2040 Version**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets#rp2040-version)
-  * [**Datasheets**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets#datasheets)
+    * [SAMD21 Microcontroller](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick#samd21-microcontroller)
 
 * [**First Steps**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/First-Steps)
   * [Installing Arduino IDE](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/First-Steps#downloading-and-installing-arduino-ide)
