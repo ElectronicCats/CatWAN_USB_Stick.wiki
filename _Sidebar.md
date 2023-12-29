@@ -9,9 +9,12 @@
   * [What is LoRaWAN?](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/1.-How-do-LoRa-and-LoRaWAN-work%3F#what-is-lorawan-long-range-wide-area-network)
     * [Examples of LoRaWAN usage](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/1.-How-do-LoRa-and-LoRaWAN-work%3F#examples-of-lorawan-usage)
 
-* [**CatWAN USB Stick**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/CatWAN-USB-Stick)
+* [**CatWAN USB Stick**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/2.-CatWAN-USB-Stick)
   * [What is CatWAN USB Stick?](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/CatWAN-USB-Stick#what-is-catwan-usb-stick)
-    * [Key Features](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/CatWAN-USB-Stick#key-features)
+    * [Key Features](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/2.-CatWAN-USB-Stick#key-features)
+    * [Specifications](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/2.-CatWAN-USB-Stick#specifications)
+    * [Schematics](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/2.-CatWAN-USB-Stick#schematics)
+
 
 * [**Schematics and Datasheets**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets)
   * [**Schematics**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Schematics-and-Datasheets#schematics)
