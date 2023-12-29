@@ -10,10 +10,9 @@
     * [Examples of LoRaWAN usage](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/1.-How-do-LoRa-and-LoRaWAN-work%3F#examples-of-lorawan-usage)
 
 * [**CatWAN USB Stick**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/2.-CatWAN-USB-Stick)
-  * [What is CatWAN USB Stick?](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/CatWAN-USB-Stick#what-is-catwan-usb-stick)
-    * [Key Features](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/2.-CatWAN-USB-Stick#key-features)
-    * [Specifications](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/2.-CatWAN-USB-Stick#specifications)
-    * [Schematics](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/2.-CatWAN-USB-Stick#schematics)
+  * [Key Features](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/2.-CatWAN-USB-Stick#key-features)
+  * [Specifications](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/2.-CatWAN-USB-Stick#specifications)
+  * [Schematics](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/2.-CatWAN-USB-Stick#schematics)
 
 * [**Understanding CatWAN USB Stick**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick)
   * [SAMD21 Version](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick#samd21-version)
