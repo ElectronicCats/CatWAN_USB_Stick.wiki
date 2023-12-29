@@ -27,9 +27,7 @@
     * [LEDs indicators](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick#leds-indicators)
     * [Power Supply Stage](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick#power-supply-stage-1)
     * [Flash memory](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick#flash-memory)
-  * [Bootloader Mode](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick#bootloader-mode)
-    * [SAMD21 Version](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick#samd21-version-1)
-    * [RP2040 Version](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick#rp2040-version-1)
+  * [Enter Bootloader mode](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/3.-Understanding-CatWAN-USB-Stick#enter-bootloader-mode)
 
 * [**First Steps with CatWAN USB Stick**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/4.-First-Steps-with-CatWAN-USB-Stick)
   * [Installing Arduino IDE](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/4.-First-Steps-with-CatWAN-USB-Stick#downloading-and-installing-arduino-ide)
