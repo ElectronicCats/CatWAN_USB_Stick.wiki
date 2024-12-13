@@ -4,7 +4,7 @@ LoRa is a modulation technology, while LoRaWAN is a protocol. LoRa is responsibl
 ## What is the range I can sniff?
 The transmission range of LoRa and LoRaWAN depends on a variety of factors, including the power of the transmitter, the sensitivity of the receiver, and the environment. And the range to be able to sniffer data depends directly on these factors
 
-Find more information about LoRa and LoRaWAN in the: [LoRa and LoRaWAN](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN) section.
+Find more information about LoRa and LoRaWAN in the: [LoRa and LoRaWAN](https://github.com/ElectronicCats/CatWANShield/wiki/1.-How-do-LoRa-and-LoRaWAN-work%3F) section.
 
 ## My question is not here! 
 
