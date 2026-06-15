@@ -49,6 +49,9 @@
   * [Using CircuitPython](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/5.-Examples#using-circuitpython)
     * [LoRa example communication](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/5.-Examples#lora-example-communication)
 
+* [**Troubleshooting**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/6.-Troubleshooting)
+  * [How to update the CatWAN USB Stick firmware](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/6.-Troubleshooting#how-to-update-the-catwan-usb-stick-firmware) 
+
 * [**FAQs**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/FAQs)
   * [What is the difference between LoRa and LoRaWAN?](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/FAQs#what-is-the-difference-between-lora-and-lorawan)
   * [What is the range I can Sniff?](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/FAQs#what-is-the-range-i-can-sniff)
