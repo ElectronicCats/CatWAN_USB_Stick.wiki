@@ -12,9 +12,9 @@
 
 The **CatWAN USB Stick** is an outstanding open-source tool designed to unlock the power of seamless LoRa troubleshooting and development. It transforms into your go-to debugging companion, offering a unique blend of versatility and non-intrusiveness. Additionally, it serves as your **hardware-level probe**, **logic analyzer**, **oscilloscope**, and **JTAG**, all packed into one sleek, highly portable package.
 
-CatWAN USB Stick features utilize its advanced radio capabilities to effortlessly monitor LoRaWAN data packages and analyze traffic between multiple LoRa radio nodes. Experience the convenience of non-intrusive debugging, allowing your software or hardware system to operate seamlessly as if the stick is not even there. You can integrate it into your current workflow without needing to alter your existing communication software-simply plug it in and gain unparalleled insights.
+CatWAN USB Stick features utilize its advanced radio capabilities to effortlessly monitor LoRaWAN data packages and analyze traffic between multiple LoRa radio nodes. Experience the convenience of non-intrusive debugging, allowing your software or hardware system to operate seamlessly as if the stick is not even there. You can integrate it into your current workflow without needing to alter your existing communication software—simply plug it in and gain unparalleled insights.
 
-## Features
+## Key Features
 
 * **Universal Compatibility:** Works seamlessly with any PC, Raspberry Pi, BeagleBone, or even a smartphone or tablet.
 * **LoRa & LoRaWAN Support:** Supports standard packet mode LoRa® as well as LoRaWAN™ Class A, B, and C configurations.
@@ -55,11 +55,11 @@ CatWAN USB Stick features utilize its advanced radio capabilities to effortlessl
     </tr>
     <tr>
       <td>SAMD21 Variant</td>
-      <td colspan="3">Microchip SAMD21 (ARM Cortex-M0+)</td>
+      <td colspan="3"><a href="https://ww1.microchip.com/downloads/aemDocuments/documents/MCU32/ProductDocuments/DataSheets/SAM-D21-DA1-Family-Data-Sheet-DS40001882H.pdf">Microchip SAMD21 (ARM Cortex-M0+)</td>
     </tr>
     <tr>
       <td>RP2040 Variant</td>
-      <td colspan="3">Raspberry Pi RP2040 (Dual ARM Cortex-M0+)</td>
+      <td colspan="3"><a href="https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf">Raspberry Pi RP2040 (Dual ARM Cortex-M0+)</td>
     </tr>
     <tr>
       <td colspan="4"><b>USB Connector</b></td>
@@ -73,7 +73,7 @@ CatWAN USB Stick features utilize its advanced radio capabilities to effortlessl
     </tr>
     <tr>
       <td>LoRa Module</td>
-      <td colspan="3">RFM95 / RFM95W-868S2</td>
+      <td colspan="3"><a href="https://cdn.sparkfun.com/assets/learn_tutorials/8/0/4/RFM95_96_97_98W.pdf">RFM95 / RFM95W-868S2</td>
     </tr>
     <tr>
       <td>Supported Bands</td>
