@@ -10,12 +10,3 @@ Find more information about LoRa and LoRaWAN in the: [LoRa and LoRaWAN](https://
 
 You can always contact our Support Team by creating an issue in [Create an issue](https://github.com/ElectronicCats/CatWAN_USB_Stick/issues) or sending us a request on our [Contact Us](https://electroniccats.com/contact/) page.
 
-
-<p align="center">
-    <a href="https://electroniccats.com/contact/">
-        <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/3831705f-050e-4fbc-93fe-882ab19f7ce3" alt="CatWANShield" width="10%">
-        <br>
-        <strong>Contact Us</strong>
-    </a>
-</p>
-
