@@ -29,10 +29,10 @@ CatWAN USB Stick features utilize its advanced radio capabilities to effortlessl
 
 | Microcontroller | Frequency Band |
 | --------------- | -------------- |
-| **SAMD21** | 915 MHz        |
-| **SAMD21** | 868 MHz        |
-| **RP2040** | 915 MHz        |
-| **RP2040** | 868 MHz        |
+| **SAMD21**      | 915 MHz        |
+| **SAMD21**      | 868 MHz        |
+| **RP2040**      | 915 MHz        |
+| **RP2040**      | 868 MHz        |
 
 > [!Important] 
 > For more information about which frequency band you should use, visit [Understanding LoRaWAN Frequencies](https://wifivitae.com/2021/06/29/lorawan-freq/).
