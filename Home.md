@@ -23,7 +23,7 @@ CatWAN USB Stick features utilize its advanced radio capabilities to effortlessl
 * **Easy Reprogramming:** Fully open-source hardware, completely compatible with Arduino IDE and CircuitPython.
 * **Advanced Monitoring:** Works natively with standard packet sniffing utilities and the dedicated *LoRa Sniffer* App.
 
-## Product Variants
+## Product variants
 
 4 variants of the CatWAN USB Stick are available. Select the appropriate frequency band based on the regulations accepted in your region:
 
