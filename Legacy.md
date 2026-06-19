@@ -1,12 +1,12 @@
-# SAMD21 Hardware Variant
+# SAMD21 hardware variant
 
 The SAMD21 variant pairs Microchip’s low-power ARM architecture with native USB capabilities, turning the stick into a highly predictable, hardware-level packet observer. 
 
 The powerful SAMD21 microcontroller is responsible for carrying out all the processing and obtaining information from the RFM95W chip. Running at 48 MHz with native USB 2.1 support, this configuration provides 256 KB of Flash memory for programming and maintains complete compatibility with both the Arduino IDE and CircuitPython environment.
 
-## Bootloader Mode
+## Bootloader mode
 
-Use bootloader mode whent the board is not listed as a COM port.
+Use bootloader mode when the board is not listed as a COM port.
 
 1. Remove the protective enclosure.
 2. Find the RESET button on the board 
