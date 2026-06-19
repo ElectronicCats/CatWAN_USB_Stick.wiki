@@ -43,5 +43,5 @@
   - [**SAMD21 Hardware variant**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Legacy#samd21-hardware-variant)
     - [Bootloader mode](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Legacy#bootloader-mode) 
     - [Deploy Customized firmware](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/Legacy#deploy-customized-firmware)
-  - [**CircuitPython and CatAN USB Stick**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/CircuitPython-and-CatWAN-USB-Stick)
+  - [**CircuitPython and CatWAN USB Stick**](https://github.com/ElectronicCats/CatWAN_USB_Stick/wiki/CircuitPython-and-CatWAN-USB-Stick)
 
